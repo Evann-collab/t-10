@@ -1,0 +1,87 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #000000, #ff3399);
+  color: #fff;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== تغليف الصفحة ===== */
+.login-wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container {
+  width: 90%;
+  max-width: 400px;
+  height: auto;
+  background-color: #1c1c1c;
+  padding: 5%;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+h2 {
+  text-align: center;
+  color: #fff;
+  font-size: clamp(1.5rem, 5vw, 2rem);
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+input, select {
+  padding: 14px;
+  border-radius: 1rem;
+  border: none;
+  font-size: clamp(1rem, 4vw, 1.2rem);
+  outline: none;
+  background-color: #333;
+  color: #fff;
+}
+
+input:focus, select:focus {
+  background-color: #444;
+}
+
+button {
+  padding: 14px;
+  border-radius: 1rem;
+  border: none;
+  background-color: #ff3399;
+  color: #fff;
+  font-size: clamp(1rem, 4vw, 1.3rem);
+  cursor: pointer;
+  transition: transform 0.1s ease, background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #ff4da6;
+  transform: scale(1.05);
+}
+
+button:active {
+  background-color: #e62e8b;
+  transform: scale(0.95);
+}
